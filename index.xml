@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Test</title>
+      <link>https://shhssh.github.io/test-vault</link>
+      <description>Last 10 notes on Test</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Balcony herb garden</title>
+    <link>https://shhssh.github.io/test-vault/Sample-notes/Balcony-herb-garden</link>
+    <guid>https://shhssh.github.io/test-vault/Sample-notes/Balcony-herb-garden</guid>
+    <description><![CDATA[  Sample note A made-up project, written to show a real-looking note. The plants and dates are invented. ]]></description>
+    <pubDate>Wed, 02 Dec 2026 03:59:34 GMT</pubDate>
+  </item><item>
+    <title>Formatting showcase</title>
+    <link>https://shhssh.github.io/test-vault/Sample-notes/Formatting-showcase</link>
+    <guid>https://shhssh.github.io/test-vault/Sample-notes/Formatting-showcase</guid>
+    <description><![CDATA[  Sample note Placeholder material. Each section shows one thing Obsidian markdown can do on the published site. ]]></description>
+    <pubDate>Wed, 02 Dec 2026 03:59:34 GMT</pubDate>
+  </item><item>
+    <title>How this site is made</title>
+    <link>https://shhssh.github.io/test-vault/Sample-notes/How-this-site-is-made</link>
+    <guid>https://shhssh.github.io/test-vault/Sample-notes/How-this-site-is-made</guid>
+    <description><![CDATA[  Sample note Placeholder material. The steps below are the real ones for this site. ]]></description>
+    <pubDate>Wed, 02 Dec 2026 03:59:34 GMT</pubDate>
+  </item><item>
+    <title>Linking notes</title>
+    <link>https://shhssh.github.io/test-vault/Sample-notes/Linking-notes</link>
+    <guid>https://shhssh.github.io/test-vault/Sample-notes/Linking-notes</guid>
+    <description><![CDATA[  Sample note Placeholder material that shows how links behave on the published site. Links A link is written [[Note name]]. ]]></description>
+    <pubDate>Wed, 02 Dec 2026 03:59:34 GMT</pubDate>
+  </item><item>
+    <title>Watering log</title>
+    <link>https://shhssh.github.io/test-vault/Sample-notes/Watering-log</link>
+    <guid>https://shhssh.github.io/test-vault/Sample-notes/Watering-log</guid>
+    <description><![CDATA[  Sample note Invented entries for the Balcony herb garden. ]]></description>
+    <pubDate>Wed, 02 Dec 2026 03:59:34 GMT</pubDate>
+  </item><item>
+    <title>Sample notes</title>
+    <link>https://shhssh.github.io/test-vault/Sample-notes/</link>
+    <guid>https://shhssh.github.io/test-vault/Sample-notes/</guid>
+    <description><![CDATA[ Placeholder notes that show what a published vault can do. Start with How this site is made. ]]></description>
+    <pubDate>Wed, 02 Dec 2026 03:59:34 GMT</pubDate>
+  </item><item>
+    <title>Test</title>
+    <link>https://shhssh.github.io/test-vault/</link>
+    <guid>https://shhssh.github.io/test-vault/</guid>
+    <description><![CDATA[  Sample content Everything under Sample notes is placeholder material, written to show what a published vault can do. Replace it with your own notes. ]]></description>
+    <pubDate>Wed, 02 Dec 2026 03:59:34 GMT</pubDate>
+  </item><item>
+    <title>Zoom AI Notetaker</title>
+    <link>https://shhssh.github.io/test-vault/Tools--and--Utilities/Zoom-AI-Notetaker</link>
+    <guid>https://shhssh.github.io/test-vault/Tools--and--Utilities/Zoom-AI-Notetaker</guid>
+    <description><![CDATA[ chromewebstore.google.com/detail/tactiq-ai-note-taker-for/fggkaccpbmombhnjkjokndojfgagejfb. ]]></description>
+    <pubDate>Tue, 01 Dec 2026 18:21:01 GMT</pubDate>
+  </item><item>
+    <title>Welcome</title>
+    <link>https://shhssh.github.io/test-vault/Welcome</link>
+    <guid>https://shhssh.github.io/test-vault/Welcome</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Tue, 01 Dec 2026 18:21:01 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
